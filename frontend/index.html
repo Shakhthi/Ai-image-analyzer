@@ -542,7 +542,7 @@
             const descriptionEl = document.getElementById('description');
             const labelsEl = document.getElementById('labels');
 
-            const API_ENDPOINT = '__API_ENDPOINT__';
+            const API_ENDPOINT = 'https://fvo3gbfvw5.execute-api.us-east-1.amazonaws.com/v1/analyze';
 
             let base64Image = null;
 
@@ -572,7 +572,7 @@
             });
 
             analyzeBtn.addEventListener('click', async () => {
-                if (!base64Image || !API_ENDPOINT) {
+                if (!base64Image || API_ENDPOINT === 'YOUR_API_GATEWAY_INVOKE_URL') {
                     alert('Please select an image first or configure the API endpoint.');
                     return;
                 }
